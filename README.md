@@ -53,27 +53,6 @@ EF-M3/
 3. Selecciona **"Open with Live Server"**
 4. El navegador se abrirá automáticamente en `http://localhost:5500`
 
-#### Usando **Python** (si tienes Python instalado):
-```bash
-# Python 3.x
-python -m http.server 8000
-
-# Python 2.x
-python -m SimpleHTTPServer 8000
-```
-Luego abre en tu navegador: `http://localhost:8000`
-
-#### Usando **Node.js** con `http-server`:
-```bash
-# Instala globalmente (una sola vez)
-npm install -g http-server
-
-# Inicia el servidor
-http-server
-
-# Navega a http://localhost:8080
-```
-
 ---
 
 ## 📦 Requisitos Técnicos
@@ -133,27 +112,8 @@ http-server
 
 ---
 
-## 🔧 Sprint 2 (Próximos Pasos)
-
-El archivo `assets/js/app.js` está preparado como placeholder para la siguiente fase:
-
-- 🔄 Conectar a una API de recetas
-- 🔍 Implementar funcionalidad de búsqueda
-- 📊 Renderizar dinámicamente las tarjetas
-- 💾 Guardar favoritos (si aplica)
-
----
-
-## 📝 Notas Desarrollador
-
-- **Imágenes:** Actualmente se usan URLs externas (Bing Images). En producción, reemplazar con imágenes locales en `assets/img/`
-- **Accesibilidad:** Se incluyeron atributos `aria-label` y `aria-live` para cumplir con WCAG 2.1
-- **CSS Personalizado:** Todos los estilos adicionales están en `assets/css/style.css`
-
----
-
 ## 👥 Autor
-**
+**Autor:** José Luis Osses Martínez
 **Proyecto:** Bootcamp JavaScript - Módulo 3  
 **Cliente:** Gourmet Go  
 **Fecha:** Diciembre 2025
