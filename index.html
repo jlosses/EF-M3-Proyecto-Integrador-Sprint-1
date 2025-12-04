@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Buscador de Recetas - Gourmet Go</title>
+    <meta name="author" content="José Luis Osses Martínez">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16x16.png">
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+		<link rel="stylesheet" href="assets/css/style.css">
+	</head>
+	<body>
+		<header class="bg-primary text-white py-4">
+			<div class="container d-flex justify-content-between align-items-center p-3">
+
+        <div class="row align-items-center">
+          <!-- Logo a la izquierda -->
+          <div class="col-6 col-md-4">
+            <a href="index.html" class="text-decoration-none fw-bold">
+              <img src="assets/img/logo.png" alt="Icono de receta" width="80" height="80" class="mb-2 img-fluid">                   
+            </a>
+          </div>
+
+          <!-- Título a la derecha -->
+          <div class="col-6 col-md-8">
+            <h1 class="mb-0">Buscador de Recetas</h1> 
+            <p class="mb-0 small">Encuentra recetas por ingrediente o nombre</p>
+          </div>
+        </div>
+				
+			</div>
+		</header>
+
+		<main class="py-5">
+			<div class="container">
+
+				<!-- HU-01: Interfaz de búsqueda -->
+				<form class="row g-2 align-items-center my-4" role="search" aria-label="Buscador de recetas">
+					<div class="col-12 col-md-9">
+						<input type="text" class="form-control" id="searchInput" placeholder="Busca por ingrediente...">
+					</div>
+					<div class="col-12 col-md-3 d-grid">
+						<button type="submit" class="btn btn-primary btn-lg">Buscar</button>
+					</div>
+				</form>
+
+				<!-- HU-02: Gelería de recetas -->
+				<section id="results" aria-live="polite">
+					<h2 class="h5 mb-3">Recetas destacadas</h2>
+					<div class="row g-4">
+
+						<div class="col-lg-4 col-md-6">
+							<div class="card h-100">
+								<img src="https://bing.com/th?id=OSK.c1f49ce43f79c7b897fec61bd171c37e" class="card-img-top" alt="Ensalada fresca">
+								<div class="card-body d-flex flex-column">
+									<h5 class="card-title">Ensalada Mediterránea</h5>
+									<p class="card-text">Fresca, ligera y llena de sabor.</p>
+									<a href="#" class="btn btn-primary mt-auto">Ver receta</a>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-lg-4 col-md-6">
+							<div class="card h-100">
+								<img src="https://tse1.mm.bing.net/th/id/OIP.QNhxh-60DENvO3N981zJ6QHaHa?pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Pasta casera">
+								<div class="card-body d-flex flex-column">
+									<h5 class="card-title">Pasta al Pesto</h5>
+									<p class="card-text">Rápida, cremosa y aromática.</p>
+									<a href="#" class="btn btn-primary mt-auto">Ver receta</a>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-lg-4 col-md-6">
+							<div class="card h-100">
+								<img src="https://tse2.mm.bing.net/th/id/OIP.gM52uVzrVDrauvSaHN4DTwHaE8?pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Sopa caliente">
+								<div class="card-body d-flex flex-column">
+									<h5 class="card-title">Sopa de Calabaza</h5>
+									<p class="card-text">Perfecta para días fríos.</p>
+									<a href="#" class="btn btn-primary mt-auto">Ver receta</a>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-lg-4 col-md-6">
+							<div class="card h-100">
+								<img src="https://lasrecetasdemiabuela.recipesown.com/wp-content/uploads/2024/04/pechugas-de-pollo-al-limon-3.webp" class="card-img-top" alt="Plato de pollo">
+								<div class="card-body d-flex flex-column">
+									<h5 class="card-title">Pollo al Limón</h5>
+									<p class="card-text">Jugoso y con un toque cítrico.</p>
+									<a href="#" class="btn btn-primary mt-auto">Ver receta</a>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-lg-4 col-md-6">
+							<div class="card h-100">
+								<img src="https://th.bing.com/th/id/R.2a51bfcbea5fc9352346b4cfc0b0c510?rik=erfCeO%2f6Bt0jWA&pid=ImgRaw&r=0" class="card-img-top" alt="Postre delicioso">
+								<div class="card-body d-flex flex-column">
+									<h5 class="card-title">Tarta de Manzana</h5>
+									<p class="card-text">Clásica y casera.</p>
+									<a href="#" class="btn btn-primary mt-auto">Ver receta</a>
+								</div>
+							</div>
+						</div>
+
+						<div class="col-lg-4 col-md-6">
+							<div class="card h-100">
+								<img src="https://tse1.mm.bing.net/th/id/OIP.DtZMDaA0zbX-jxxsYCzLRgHaE8?pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Bebida saludable">
+								<div class="card-body d-flex flex-column">
+									<h5 class="card-title">Smoothie Verde</h5>
+									<p class="card-text">Energético y nutritivo.</p>
+									<a href="#" class="btn btn-primary mt-auto">Ver receta</a>
+								</div>
+							</div>
+						</div>
+
+					</div>
+				</section>
+
+			</div>
+		</main>
+
+		<footer class="bg-light py-4">
+			<div class="container text-center small">
+				<p class="mb-0">Gourmet Go — Prototipo visual Sprint 1</p>
+			</div>
+		</footer>
+
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+		<script src="assets/js/app.js"></script>
+	</body>
+</html>
